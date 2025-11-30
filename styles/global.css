@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* ----------------------------- */
+/* LIGHT MODE VARIABLES (DEFAULT) */
+/* ----------------------------- */
+:root {
+  /* Base */
+  --background: #F5F1E8;
+  --text-primary: #2A2A2A;
+  --heading: #3E276B;
+
+  /* Accents */
+  --accent-primary: #C9A95A;
+  --accent-secondary: #8B6F47;
+
+  /* UI */
+  --card-bg: #FFFFFF;
+  --border-soft: #D8C7A9;
+}
+
+
+/* ----------------------------- */
+/* TAILWIND THEME BRIDGE         */
+/* ----------------------------- */
+@theme inline {
+  --color-background: var(--background);
+  --color-text-primary: var(--text-primary);
+  --color-heading: var(--heading);
+
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-secondary: var(--accent-secondary);
+
+  --color-card: var(--card-bg);
+  --color-border-soft: var(--border-soft);
+
+  --font-title: var(--font-title);
+  --font-body: var(--font-body);
+}
+
+/* ----------------------------- */
+/* BASE STYLES                   */
+/* ----------------------------- */
+body {
+  background-color: var(--background);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
